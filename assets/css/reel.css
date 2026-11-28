@@ -161,7 +161,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   box-shadow: 0 40px 100px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.02);
 }
 
-.index-strip { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+.index-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
 .index-card {
   position: relative;
   display: grid;
@@ -182,10 +182,14 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .index-card small { font-size: 12.5px; color: var(--ink-2); }
 .index-card:hover { border-color: var(--line-2); transform: translateY(-2px); }
 .index-card:hover img { opacity: 0.8; transform: scale(1.04); }
+/* A logo instead of a photo: centered in the space above the card's text. */
+.index-card.logo-card { background: radial-gradient(120% 90% at 50% 0%, rgba(77, 163, 255, 0.16), transparent 70%); }
+.index-card.logo-card img { inset: 0 0 42%; width: 64%; height: auto; margin: auto; object-fit: contain; opacity: 0.85; }
+.index-card.logo-card:hover img { opacity: 1; transform: scale(1.04); }
 @media (max-width: 900px) {
   .open-grid { grid-template-columns: 1fr; }
   .open-portrait { order: -1; justify-self: start; max-width: 260px; }
-  .index-strip { grid-template-columns: repeat(5, minmax(184px, 1fr)); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 4px; }
+  .index-strip { grid-template-columns: repeat(6, minmax(184px, 1fr)); overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding-bottom: 4px; }
   .index-strip::-webkit-scrollbar { display: none; }
   .index-card { scroll-snap-align: start; min-height: 130px; }
 }
@@ -221,6 +225,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .chapter-head .label { margin-bottom: 18px; display: block; }
 .chapter-head h2 { font-size: clamp(48px, 8.4vw, 120px); }
 .chapter-head .lede { margin-top: 24px; }
+.chapter-head.work .work-logo { display: block; width: clamp(170px, 22vw, 260px); height: auto; margin-bottom: clamp(28px, 4vw, 44px); }
 
 /* ---------- Scroll-driven scenes (pinned stage; assets/js/scroll-scene.js) ---------- */
 
