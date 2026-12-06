@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Edan Liahovetsky — Résumé</title>
+  <style>
+    @page {
+      size: letter portrait;
+      margin: 0.38in 0.48in 0.36in 0.48in;
+    }
+
+    :root {
+      --ink-strong: #192b38;
+      --ink-body: #232e36;
+      --accent: #14657d;
+      --muted: #526069;
+      --rule-header: #a5bdc5;
+      --rule-section: #ccd9dd;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      background: #ffffff;
+      color: var(--ink-body);
+      font-family: "Calibri", "Carlito", "Segoe UI", -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+      font-size: 9.2pt;
+      line-height: 1.17;
+      -webkit-font-smoothing: antialiased;
+      -webkit-print-color-adjust: exact;
+      print-color-adjust: exact;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    /* ---------- Header ---------- */
+    .header {
+      text-align: center;
+      padding-bottom: 7.5pt;
+      margin-bottom: 7.5pt;
+      border-bottom: 1.1pt solid var(--rule-header);
+    }
+
+    .name {
+      font-size: 17pt;
+      font-weight: 700;
+      color: var(--ink-strong);
+      letter-spacing: 0.025em;
+      line-height: 1.05;
+    }
+
+    .tagline {
+      margin-top: 2.5pt;
+      font-size: 9pt;
+      font-weight: 700;
+      color: var(--accent);
+      line-height: 1.2;
+    }
+
+    .tagline .pipe {
+      margin: 0 5pt;
+      font-weight: 400;
+    }
+
+    .contact-row {
+      margin-top: 1.8pt;
+      font-size: 8.6pt;
+      color: var(--muted);
+      line-height: 1.22;
+    }
+
+    .contact-row a {
+      font-size: 8.9pt;
+      color: var(--accent);
+    }
+
+    .contact-row .sep {
+      margin: 0 5pt;
+      color: var(--muted);
+    }
+
+    /* ---------- Sections ---------- */
+    section {
+      margin-bottom: 4.8pt;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 8.3pt;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      color: var(--accent);
+      line-height: 1.05;
+      padding-bottom: 1.5pt;
+      margin-bottom: 2.8pt;
+      border-bottom: 0.65pt solid var(--rule-section);
+    }
+
+    p {
+      font-size: 9.2pt;
+      line-height: 1.17;
+    }
+
+    /* ---------- Entries ---------- */
+    .entry {
+      margin-bottom: 3.5pt;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    .entry-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12pt;
+      margin-bottom: 1.3pt;
+    }
+
+    .entry-title {
+      font-size: 9.2pt;
+      font-weight: 700;
+      color: var(--ink-strong);
+      line-height: 1.17;
+    }
+
+    .entry-title .pipe {
+      margin: 0 4.5pt;
+      font-weight: 400;
+      color: var(--muted);
+    }
+
+    .entry-date {
+      font-size: 8.3pt;
+      font-weight: 400;
+      color: var(--muted);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .edu-details {
+      font-size: 9.2pt;
+      line-height: 1.17;
+    }
+
+    .edu-details strong {
+      color: var(--ink-strong);
+      font-weight: 700;
+    }
+
+    .edu-gap {
+      display: inline-block;
+      width: 14pt;
+    }
+
+    /* ---------- Bullets ---------- */
+    ul.bullets {
+      list-style-type: disc;
+      padding-left: 12.5pt;
+      margin-top: 1pt;
+    }
+
+    ul.bullets li {
+      padding-left: 1pt;
+      margin-bottom: 1.5pt;
+      font-size: 9.2pt;
+      line-height: 1.17;
+    }
+
+    ul.bullets li:last-child {
+      margin-bottom: 0;
+    }
+
+    ul.bullets li::marker {
+      color: var(--accent);
+      font-size: 8.5pt;
+    }
+
+    /* ---------- Compact inline-lead rows ---------- */
+    .inline-item {
+      margin-bottom: 1.8pt;
+      font-size: 9.2pt;
+      line-height: 1.17;
+    }
+
+    .inline-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .inline-item strong {
+      color: var(--ink-strong);
+      font-weight: 700;
+    }
+
+    .inline-item .pipe {
+      margin: 0 4pt;
+      font-weight: 400;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="header">
+    <h1 class="name">EDAN LIAHOVETSKY</h1>
+    <div class="tagline">Robotics Software<span class="pipe">|</span>Autonomous Systems<span class="pipe">|</span>Open-Source Engineering</div>
+    <div class="contact-row"><!--PHONE_PREFIX--><a href="mailto:edan.liahovetsky@icloud.com">edan.liahovetsky@icloud.com</a></div>
+    <div class="contact-row"><a href="https://edanliahovetsky.github.io/">edanliahovetsky.github.io</a><span class="sep">|</span><a href="https://github.com/edanliahovetsky">github.com/edanliahovetsky</a><span class="sep">|</span><a href="https://www.linkedin.com/in/edan-liahovetsky/">LinkedIn</a></div>
+  </header>
+
+  <section>
+    <h2>Profile</h2>
+    <p>Software engineering contractor at Speechify and creator of BLine, an open-source robotics autonomy suite adopted by 50+ FIRST Robotics Competition teams, including 24 at the 2026 World Championship. President and programming lead of Rebel Robotics (Team 2638).</p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">Great Neck South High School<span class="pipe">|</span>Great Neck, NY</div>
+        <div class="entry-date">Class of 2027</div>
+      </div>
+      <div class="edu-details"><strong>GPA:</strong> 98.6 weighted / 93.9 unweighted<span class="edu-gap"></span><strong>SAT:</strong> 1540 superscore (790 Math, 750 Reading &amp; Writing)</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Work Experience</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">Speechify<span class="pipe">|</span>Software Engineering Contractor (Part-time)</div>
+        <div class="entry-date">Nov 2026–Present</div>
+      </div>
+      <ul class="bullets">
+        <li>Own an internal agentic code-review service end-to-end; shipped to production within three weeks, replacing a widely used commercial third-party reviewer.</li>
+        <li>Built an offline evaluation harness from historical pull requests and escaped production bugs to benchmark review architectures, iterate on context/prompts, and catch regressions prior to rollout.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Selected Engineering Projects</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">BLine<span class="pipe">|</span>Creator, Maintainer &amp; Community Lead</div>
+        <div class="entry-date">Jun 2025–Present</div>
+      </div>
+      <ul class="bullets">
+        <li>Identified limited robot testing time as an autonomy-development bottleneck; designed BLine to help teams author, tune, and validate reliable routines despite imperfect drivetrains.</li>
+        <li>Built endpoint path tracking, cross-track correction, handoff radii, motion constraints, Java/WPILib integration, and web/desktop path-authoring and simulation tools; maintain documentation, releases, and direct team support.</li>
+        <li>Adopted by 50+ teams, including 24 at the 2026 World Championship. In 2026, adopting teams won 12 competitions (2 regionals, 5 district events, 5 state/district championships) and a World Championship division; one ranked #1 in its Championship division and won its Autonomous Award.</li>
+        <li>Collaborating with FIRST engineers on 2027 ecosystem integration; FIRST’s official 2027 WPILib documentation recommends BLine alongside PathPlanner and Choreo.</li>
+        <li>In randomized WPILib physics-simulation trials against PathPlanner using an Artificial Bee Colony optimizer, measured 97% lower path computation time and 66% lower waypoint cross-track error.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">wpilib-agent-tools<span class="pipe">|</span>Creator</div>
+        <div class="entry-date">Feb 2026–Present</div>
+      </div>
+      <ul class="bullets">
+        <li>Architected an open-source toolkit enabling AI coding agents (Codex, Claude Code, Cursor) to run robot simulations, collect telemetry, analyze logs, revise code, and re-test in sandboxed engineering loops.</li>
+        <li>Validated in daily development on Rebel Robotics (Team 2638) and BLine; established that graphing telemetry outperforms raw log dumps for agent root-cause diagnosis.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Robotics Leadership &amp; Systems Engineering</h2>
+    <div class="entry">
+      <div class="entry-head">
+        <div class="entry-title">Rebel Robotics (Team 2638)<span class="pipe">|</span>President &amp; Programming Lead</div>
+        <div class="entry-date">Member since 2022</div>
+      </div>
+      <ul class="bullets">
+        <li>Lead all-hands meetings and competition strategy for a 100+ member team; recruit and mentor new members through hands-on technical workshops; present the team’s work at public events.</li>
+        <li>Rebuilt the Java/WPILib software stack around structured logging, log replay, and physics simulation; led swerve-drive, vision-based pose estimation, and automated alignment development.</li>
+        <li>Coach the drive team on autonomous selection, pre-match checks, and field debugging; operate and debug the robot at events, including four FIRST World Championship qualifications. Team earned two 2026 Excellence in Engineering Awards and the 2024 World Championship Engineering Inspiration Award.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Research &amp; Engineering Experience</h2>
+    <p class="inline-item"><strong>NASA Glenn High School Engineering Institute<span class="pipe">|</span>July 2025.</strong> Completed hands-on engineering projects, received Outstanding Achievement recognition, and arranged additional rover-mobility laboratory shadowing.</p>
+    <p class="inline-item"><strong>Applied research.</strong> Built geospatial datasets and a Random Forest model to study natural hydrogen occurrence and model limitations; generated synthetic imagery in Unreal Engine 5 for drone-based litter-detection research.</p>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <p class="inline-item"><strong>Programming:</strong> Java (primary); Python and C++ (working knowledge); TypeScript, React, and Tauri (project experience).</p>
+    <p class="inline-item"><strong>Agentic engineering:</strong> Multi-agent orchestration, agent harnesses, offline evaluation pipelines, context engineering, sandboxed verification loops (Claude Code, Codex, Antigravity, Cursor).</p>
+    <p class="inline-item"><strong>Robotics &amp; systems:</strong> WPILib, PID/motion profiling, computer vision, AprilTags, physics simulation, CAN/CAN FD.</p>
+    <p class="inline-item"><strong>Hardware:</strong> Robot wiring and electrical integration, 3D printing; working knowledge of CAD and CNC.</p>
+  </section>
+
+  <section>
+    <h2>Honors &amp; Additional Activities</h2>
+    <p class="inline-item"><strong>Honors:</strong> National Merit Commended Student (2026); AP Scholar with Distinction (2026).</p>
+    <p class="inline-item"><strong>Additional:</strong> Paid FIRST LEGO League coach; founder and pianist, Flat 7 jazz-fusion quartet.</p>
+  </section>
+
+</body>
+</html>
