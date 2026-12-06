@@ -535,10 +535,10 @@ function wallFrame(now) {
 if (reduceMotion || !("IntersectionObserver" in window)) {
   for (const p of DROPS) p.el.style.visibility = "visible";
 } else {
-  wallCount.textContent = "0";
   new IntersectionObserver((entries, io) => {
     if (!entries[0].isIntersecting) return;
     io.disconnect();
+    wallCount.textContent = "0";
     wallStart = performance.now();
     requestAnimationFrame(wallFrame);
   }, { threshold: 0.45 }).observe(wall);
